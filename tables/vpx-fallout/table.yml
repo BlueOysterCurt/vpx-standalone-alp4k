@@ -2,15 +2,16 @@
 fps: 55
 pupArchiveFormat: "rar"
 pupArchiveRoot: "fallout"
-pupChecksum: "03f29d4515017dfcfbe5a51504863a3f"
+pupChecksum: "03F29D4515017DFCFBE5A51504863A3F"
 pupRequired: true
+pupVersion: "1"
 pupVPSId: "XqsrKS4lpF"
-romChecksum: "e427cf6dd232a791191ac94e583688bc"
-romNotes: "Use rom included with VPX"
-romBundled: "true"
+romBundled: true
+romChecksum: "E427CF6DD232A791191AC94E583688BC"
+romNotes: "Bundled with .vpx in same download .zip"
 tableVPSId: "7lRqLeldtK"
 testers:
   - "Wraith"
   - "mrandromeda"
-vpxChecksum: "a2874742de5186b402fb05cbf98be255"
+vpxChecksum: "A2874742DE5186B402FB05CBF98BE255"
 vpxVPSId: "mUYcb63dvR"
