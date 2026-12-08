@@ -1,5 +1,4 @@
 ---
-enabled: false
 fps: 55
 pupArchiveFormat: "rar"
 pupArchiveRoot: "fallout"
@@ -8,7 +7,7 @@ pupRequired: true
 pupVPSId: "XqsrKS4lpF"
 romChecksum: "e427cf6dd232a791191ac94e583688bc"
 romNotes: "Use rom included with VPX"
-romVPSId: "8KEkqK9jYd"
+romBundled: "true"
 tableVPSId: "7lRqLeldtK"
 testers:
   - "Wraith"
