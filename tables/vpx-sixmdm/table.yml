@@ -8,6 +8,7 @@ pupArchiveFormat: "rar"
 pupArchiveRoot: "smmanc"
 pupChecksum: "EF8B7ABDFFC2053A1AC088B8BC238BB5"
 pupNotes: "Download Larouillas 1.0"
+pupRequired: true
 pupVersion: "1.0"
 pupVPSId: "jymfxGVGQk"
 romChecksum: "E41853D7AB3A42BB5D8DC1ACE9E55B07"
