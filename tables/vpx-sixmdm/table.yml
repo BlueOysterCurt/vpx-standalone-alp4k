@@ -2,7 +2,7 @@
 fps: 60
 mainNotes: >-
   This version is also compatible with the 1978 static backglass having VPSId: 87k7N7A6sy. 
-  Just download, unzip, and rename 'The Six Million Dollar Man (Bally 1978).directb2s' to 'vpx-sixmdm.b2s'
+  Just download, unzip, and rename 'The Six Million Dollar Man (Bally 1978).directb2s' to 'vpx-sixmdm.directb2s'
   Then, upload it in Table Mnager, delete the pupvideos folder, and delete vpx-sixmdm.ini. All set!
 pupArchiveFormat: "rar"
 pupArchiveRoot: "smmanc"
